@@ -1,0 +1,23 @@
+{
+    "name": "Daddy PDF — Free Online PDF Utility",
+    "short_name": "Daddy PDF",
+    "description": "Free browser-based PDF utility to merge, split, reorder, compress PDFs, and convert DOCX or images to PDF with zero server uploads.",
+    "start_url": "./",
+    "display": "standalone",
+    "background_color": "#f7f8fc",
+    "theme_color": "#6657d9",
+    "icons": [
+        {
+            "src": "assets/icons/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "assets/icons/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ]
+}
