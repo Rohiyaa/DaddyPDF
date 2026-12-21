@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rohiyaa.github.io/pdf-utils/sitemap.xml
+Sitemap: https://daddypdf.rohiyaa.tech/sitemap.xml
