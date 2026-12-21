@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Daddy PDF — Free Online PDF Utility | Merge, Split, Compress</title>
+    <meta name="description" content="Free browser-based PDF utility to merge, split, reorder, compress PDFs, and convert DOCX or images to PDF. Private, fast, and zero server uploads.">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="author" content="Daddy PDF">
+    <meta name="application-name" content="Daddy PDF">
+    <meta name="theme-color" content="#6657d9">
+    <link rel="canonical" href="https://rohiyaa.github.io/pdf-utils/">
+
+    <!-- Favicons & App Icons -->
+    <link rel="icon" href="favicon.ico" sizes="48x48">
+    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/icons/favicon-32x32.png" type="image/png" sizes="32x32">
+    <link rel="icon" href="assets/icons/favicon-16x16.png" type="image/png" sizes="16x16">
+    <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" sizes="180x180">
+    <link rel="manifest" href="site.webmanifest">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Daddy PDF">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:url" content="https://rohiyaa.github.io/pdf-utils/">
+    <meta property="og:title" content="Daddy PDF — Free Online PDF Utility (No Uploads)">
+    <meta property="og:description" content="Merge, split, reorder, compress PDFs, and convert DOCX or images to PDF directly in your browser. 100% private with zero server uploads.">
+    <meta property="og:image" content="https://rohiyaa.github.io/pdf-utils/assets/icons/og-image.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Daddy PDF — Free browser-based PDF utility for merging, splitting, reordering, compressing, and converting documents with zero uploads.">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Daddy PDF — Free Online PDF Utility (No Uploads)">
+    <meta name="twitter:description" content="Merge, split, reorder, compress PDFs, and convert DOCX or images to PDF directly in your browser. Zero server uploads.">
+    <meta name="twitter:image" content="https://rohiyaa.github.io/pdf-utils/assets/icons/og-image.png">
+    <meta name="twitter:image:alt" content="Daddy PDF — Free browser-based PDF utility">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "WebApplication",
+                "name": "Daddy PDF",
+                "alternateName": "Daddy PDF Utility",
+                "url": "https://rohiyaa.github.io/pdf-utils/",
+                "description": "Free browser-based PDF utility to merge, split, reorder, compress PDFs, and convert DOCX or images to PDF locally with zero server uploads.",
+                "applicationCategory": "UtilitiesApplication",
+                "operatingSystem": "Any",
+                "browserRequirements": "Requires a modern browser with JavaScript enabled",
+                "isAccessibleForFree": true,
+                "image": "https://rohiyaa.github.io/pdf-utils/assets/icons/og-image.png",
+                "offers": {
+                    "@type": "Offer",
+                    "price": "0",
+                    "priceCurrency": "USD"
+                },
+                "featureList": [
+                    "Merge multiple PDF files into one document",
+                    "Split PDF by custom page ranges or every N pages into a ZIP archive",
+                    "Reorder, rotate, and remove PDF pages with thumbnail previews",
+                    "Compress PDF with lossless optimization or adjustable JPEG quality",
+                    "Convert DOCX Word documents to PDF with live layout-change warnings",
+                    "Convert JPG, PNG, WebP, GIF, and BMP images to PDF"
+                ],
+                "creator": {
+                    "@type": "Person",
+                    "name": "Rohiyaa",
+                    "url": "https://rohiyaa.github.io/rohiyaa-portfolio"
+                }
+            },
+            {
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "Are my PDF files uploaded to a server?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "No. Daddy PDF is a 100% static, browser-based PDF utility. Merging, splitting, reordering, compressing, and converting all run locally on your device so your files never leave your browser."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Is Daddy PDF free to use?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. Every tool is free to use with no accounts, watermarks, or daily upload limits."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Will converting a large PDF freeze my browser?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "No. Heavy PDF libraries load only when you open a tool. PDF assembly runs inside a Web Worker where supported, thumbnails load lazily as you scroll, and page-by-page tasks yield to the browser with a progress bar and cancel button."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Why does DOCX to PDF show a layout warning?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Browser-based conversion approximates Microsoft Word layout without relying on a server or desktop Word installation. Daddy PDF inspects your .docx file before exporting and warns you if it detects features that may shift, such as floating images, custom fonts, merged tables, headers, footers, or changed page counts."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "What image formats can I convert to PDF?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "You can convert JPG, JPEG, PNG, WebP, GIF, and BMP images into a single PDF with custom page size (Fit, A4, Letter), orientation, margins, rotation, and quality settings."
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+    </script>
+
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+    <svg class="icon-library" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+        <symbol id="icon-mark" viewBox="0 0 40 40">
+            <path d="M11 5h12l8 8v22H11a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z" fill="currentColor"/>
+            <path d="M23 5v8h8" fill="none" stroke="#fff" stroke-linejoin="round" stroke-width="2"/>
+            <path d="M12 23h15M12 28h11" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="2"/>
+            <path d="M13 17h8" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="2"/>
+        </symbol>
+        <symbol id="icon-merge" viewBox="0 0 48 48">
+            <path d="M10 8v10a6 6 0 0 0 6 6h16M38 40V30a6 6 0 0 0-6-6H16M10 8l-5 5m5-5 5 5M38 40l-5-5m5 5 5-5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+        </symbol>
+        <symbol id="icon-split" viewBox="0 0 48 48">
+            <path d="M9 10h11a6 6 0 0 1 6 6v16a6 6 0 0 0 6 6h7M9 38h11a6 6 0 0 0 6-6M9 10l-4 4m4-4 4 4m25 22-4-4m4 4 4-4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+        </symbol>
+        <symbol id="icon-reorder" viewBox="0 0 48 48">
+            <path d="M19 11h20M19 24h20M19 37h20M9 15l4-4 4 4M13 11v9m-4 7 4 4 4-4m-4 4v-9" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+        </symbol>
+        <symbol id="icon-compress" viewBox="0 0 48 48">
+            <path d="M17 7v10H7m34 0H31V7M7 31h10v10m24-10H31v10M7 17l12 12m22-12L29 29" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+        </symbol>
+        <symbol id="icon-doc" viewBox="0 0 48 48">
+            <path d="M12 5h16l9 9v28H12a4 4 0 0 1-4-4V9a4 4 0 0 1 4-4Z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2.5"/>
+            <path d="M28 5v10h9M15 23h17m-17 6h17m-17 6h11" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+        </symbol>
+        <symbol id="icon-image" viewBox="0 0 48 48">
+            <rect x="6" y="8" width="36" height="32" rx="5" fill="none" stroke="currentColor" stroke-width="2.5"/>
+            <circle cx="17" cy="19" r="3" fill="none" stroke="currentColor" stroke-width="2.5"/>
+            <path d="m8 34 10-10 8 8 6-6 8 8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+        </symbol>
+        <symbol id="icon-shield" viewBox="0 0 48 48">
+            <path d="M24 5 39 11v11c0 10-6 17-15 21C15 39 9 32 9 22V11l15-6Z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2.5"/>
+            <path d="m17 24 5 5 10-11" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+        </symbol>
+        <symbol id="icon-arrow" viewBox="0 0 20 20">
+            <path d="M4 10h12m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"/>
+        </symbol>
+        <symbol id="icon-search" viewBox="0 0 24 24">
+            <circle cx="10.8" cy="10.8" r="6.8" fill="none" stroke="currentColor" stroke-width="1.8"/>
+            <path d="m16 16 4.5 4.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"/>
+        </symbol>
+        <symbol id="icon-menu" viewBox="0 0 24 24">
+            <path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"/>
+        </symbol>
+        <symbol id="icon-close" viewBox="0 0 24 24">
+            <path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"/>
+        </symbol>
+        <symbol id="icon-upload" viewBox="0 0 24 24">
+            <path d="M12 16V4m0 0-4.5 4.5M12 4l4.5 4.5M4 16v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"/>
+        </symbol>
+        <symbol id="icon-download" viewBox="0 0 24 24">
+            <path d="M12 4v12m0 0-4.5-4.5M12 16l4.5-4.5M4 17v1a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-1" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"/>
+        </symbol>
+        <symbol id="icon-trash" viewBox="0 0 24 24">
+            <path d="M4 7h16M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2m-8 0 1 12a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2l1-12" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/>
+        </symbol>
+        <symbol id="icon-warning" viewBox="0 0 24 24">
+            <path d="M12 3.5 21 19.5H3L12 3.5Z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.9"/>
+            <path d="M12 9.5v4.5m0 2.5v.3" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"/>
+        </symbol>
+        <symbol id="icon-check" viewBox="0 0 24 24">
+            <path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.1"/>
+        </symbol>
+        <symbol id="icon-up" viewBox="0 0 24 24">
+            <path d="m6 15 6-6 6 6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </symbol>
+        <symbol id="icon-down" viewBox="0 0 24 24">
+            <path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </symbol>
+        <symbol id="icon-left" viewBox="0 0 24 24">
+            <path d="m15 6-6 6 6 6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </symbol>
+        <symbol id="icon-right" viewBox="0 0 24 24">
+            <path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        </symbol>
+        <symbol id="icon-rotate" viewBox="0 0 24 24">
+            <path d="M20 7v5h-5M19.5 12A7.5 7.5 0 1 1 17 6.3L20 9" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"/>
+        </symbol>
+        <symbol id="icon-print" viewBox="0 0 24 24">
+            <path d="M7 9V4h10v5M6 17H4a1 1 0 0 1-1-1v-5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5a1 1 0 0 1-1 1h-2M7 14h10v6H7v-6Z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8"/>
+        </symbol>
+        <symbol id="icon-file" viewBox="0 0 24 24">
+            <path d="M7 3h7l5 5v12a1 1 0 0 1-1 1H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8"/>
+            <path d="M14 3v5h5" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8"/>
+        </symbol>
+        <symbol id="icon-plus" viewBox="0 0 24 24">
+            <path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"/>
+        </symbol>
+        <symbol id="icon-undo" viewBox="0 0 24 24">
+            <path d="M4 9h10a5 5 0 1 1 0 10h-2M4 9l4-4M4 9l4 4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"/>
+        </symbol>
+    </svg>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="#" aria-label="Daddy PDF home">
+                <svg class="brand-mark" aria-hidden="true"><use href="#icon-mark"></use></svg>
+                <span>Daddy<span class="brand-accent">PDF</span></span>
+            </a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+                <svg aria-hidden="true"><use href="#icon-menu"></use></svg>
+            </button>
+            <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+                <a class="nav-link active" href="#home">Home</a>
+                <a class="nav-link" href="#tools">All tools</a>
+                <a class="nav-link" href="#about">About</a>
+                <a class="nav-cta" href="#tools">Explore tools <svg aria-hidden="true"><use href="#icon-arrow"></use></svg></a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-orb hero-orb-one" aria-hidden="true"></div>
+            <div class="hero-orb hero-orb-two" aria-hidden="true"></div>
+            <div class="container hero-layout">
+                <div class="hero-copy">
+                    <p class="eyebrow"><span class="eyebrow-dot"></span> FREE BROWSER-BASED PDF UTILITY</p>
+                    <h1>Make PDFs<br>work <span>for you.</span></h1>
+                    <p class="hero-description">Merge, split, reorder, compress PDFs, and convert DOCX or images to PDF — right in your browser, with zero server uploads.</p>
+                    <a class="button button-primary" href="#tools">Explore all tools <svg aria-hidden="true"><use href="#icon-arrow"></use></svg></a>
+                    <div class="hero-note">
+                        <svg aria-hidden="true"><use href="#icon-shield"></use></svg>
+                        <span>100% browser-based — your files never leave your device.</span>
+                    </div>
+                </div>
+                <div class="hero-art" aria-hidden="true">
+                    <div class="art-glow"></div>
+                    <div class="paper paper-back"></div>
+                    <div class="paper paper-front">
+                        <div class="paper-top"><span class="paper-dot"></span><span class="paper-dot"></span><span class="paper-dot"></span></div>
+                        <div class="paper-file-icon"><svg><use href="#icon-mark"></use></svg></div>
+                        <div class="paper-line line-wide"></div>
+                        <div class="paper-line line-mid"></div>
+                        <div class="paper-line line-short"></div>
+                        <div class="paper-footer"><span>YOUR FILES</span><span>PDF · DOC · JPG</span></div>
+                    </div>
+                    <div class="float-card float-card-top"><span class="float-icon float-purple"><svg><use href="#icon-merge"></use></svg></span><span>One less thing<br>to figure out</span></div>
+                    <div class="float-card float-card-bottom"><span class="float-check">✓</span><span>Tools for everyday<br>document tasks</span></div>
+                    <span class="art-spark spark-one">✳</span>
+                    <span class="art-spark spark-two">✦</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="tools-section" id="tools">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">THE TOOLBOX</p>
+                        <h2>What do you need<br class="mobile-break"> to do today?</h2>
+                    </div>
+                    <p class="section-intro">Pick a task or search the toolbox.<br>Everything you need, right where you expect it.</p>
+                </div>
+
+                <div class="tool-controls">
+                    <div class="filter-list" role="group" aria-label="Filter tools by category">
+                        <button class="filter-button selected" type="button" data-filter="all" aria-pressed="true">All tools <span>6</span></button>
+                        <button class="filter-button" type="button" data-filter="organize" aria-pressed="false">Organize</button>
+                        <button class="filter-button" type="button" data-filter="optimize" aria-pressed="false">Optimize</button>
+                        <button class="filter-button" type="button" data-filter="convert" aria-pressed="false">Convert</button>
+                    </div>
+                    <label class="search-box">
+                        <svg aria-hidden="true"><use href="#icon-search"></use></svg>
+                        <input id="tool-search" type="search" placeholder="Search tools..." autocomplete="off" aria-label="Search tools">
+                        <kbd>/</kbd>
+                    </label>
+                </div>
+
+                <p class="results-message" id="results-message" aria-live="polite"></p>
+                <div class="tool-grid" id="tool-grid">
+                    <article class="tool-card" data-tool="merge" data-category="organize" data-search="merge pdf combine join organize">
+                        <div class="tool-card-top"><span class="tool-icon icon-lilac"><svg><use href="#icon-merge"></use></svg></span><span class="tool-tag">ORGANIZE</span></div>
+                        <h3>Merge PDF</h3>
+                        <p>Bring multiple PDF files together into one neat document.</p>
+                        <button class="tool-link" type="button" data-open-tool="merge">Open tool <svg aria-hidden="true"><use href="#icon-arrow"></use></svg></button>
+                    </article>
+                    <article class="tool-card" data-tool="split" data-category="organize" data-search="split pdf separate pages organize">
+                        <div class="tool-card-top"><span class="tool-icon icon-peach"><svg><use href="#icon-split"></use></svg></span><span class="tool-tag">ORGANIZE</span></div>
+                        <h3>Split PDF</h3>
+                        <p>Separate pages or sections into smaller PDF files.</p>
+                        <button class="tool-link" type="button" data-open-tool="split">Open tool <svg aria-hidden="true"><use href="#icon-arrow"></use></svg></button>
+                    </article>
+                    <article class="tool-card" data-tool="reorder" data-category="organize" data-search="reorder pdf rearrange pages move page organize order rotate">
+                        <div class="tool-card-top"><span class="tool-icon icon-lilac"><svg><use href="#icon-reorder"></use></svg></span><span class="tool-tag">ORGANIZE</span></div>
+                        <h3>Reorder PDF</h3>
+                        <p>Change the page order, rotate, or remove pages in a PDF.</p>
+                        <button class="tool-link" type="button" data-open-tool="reorder">Open tool <svg aria-hidden="true"><use href="#icon-arrow"></use></svg></button>
+                    </article>
+                    <article class="tool-card" data-tool="compress" data-category="optimize" data-search="compress pdf reduce shrink optimize">
+                        <div class="tool-card-top"><span class="tool-icon icon-mint"><svg><use href="#icon-compress"></use></svg></span><span class="tool-tag">OPTIMIZE</span></div>
+                        <h3>Compress PDF</h3>
+                        <p>Make a PDF smaller and easier to share or store.</p>
+                        <button class="tool-link" type="button" data-open-tool="compress">Open tool <svg aria-hidden="true"><use href="#icon-arrow"></use></svg></button>
+                    </article>
+                    <article class="tool-card" data-tool="docx-to-pdf" data-category="convert" data-search="docx word document convert pdf">
+                        <div class="tool-card-top"><span class="tool-icon icon-blue"><svg><use href="#icon-doc"></use></svg></span><span class="tool-tag">CONVERT</span></div>
+                        <h3>DOCX to PDF</h3>
+                        <p>Turn a Word document into a PDF right inside your browser.</p>
+                        <button class="tool-link" type="button" data-open-tool="docx-to-pdf">Open tool <svg aria-hidden="true"><use href="#icon-arrow"></use></svg></button>
+                    </article>
+                    <article class="tool-card" data-tool="image-to-pdf" data-category="convert" data-search="image jpg jpeg png webp gif bmp picture convert pdf">
+                        <div class="tool-card-top"><span class="tool-icon icon-yellow"><svg><use href="#icon-image"></use></svg></span><span class="tool-tag">CONVERT</span></div>
+                        <h3>Image to PDF</h3>
+                        <p>Put your images together in a PDF document.</p>
+                        <button class="tool-link" type="button" data-open-tool="image-to-pdf">Open tool <svg aria-hidden="true"><use href="#icon-arrow"></use></svg></button>
+                    </article>
+                    <div class="no-results" id="no-results" hidden>
+                        <span class="no-results-icon"><svg aria-hidden="true"><use href="#icon-search"></use></svg></span>
+                        <h3>No matching tools</h3>
+                        <p>Try another search or choose a different category.</p>
+                        <button class="reset-button" type="button">Clear filters</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-section" id="about">
+            <div class="container about-inner">
+                <div class="about-icon"><svg aria-hidden="true"><use href="#icon-shield"></use></svg></div>
+                <div>
+                    <p class="eyebrow">LESS FUSS, MORE DONE</p>
+                    <h2>Document tasks<br>should feel simple.</h2>
+                    <p class="about-copy">Daddy PDF processes every document directly inside your browser using static client-side code — no server uploads, no accounts, and no waiting on external services. Tools load only when you open them to keep the page fast and lightweight.</p>
+                </div>
+                <a class="button button-light" href="#tools">Find a tool <svg aria-hidden="true"><use href="#icon-arrow"></use></svg></a>
+            </div>
+        </section>
+
+        <section class="faq-section" id="faq" aria-labelledby="faq-heading">
+            <div class="container">
+                <div class="faq-header">
+                    <p class="eyebrow">COMMON QUESTIONS</p>
+                    <h2 id="faq-heading">About this PDF utility</h2>
+                </div>
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>Are my PDF files uploaded to a server?</summary>
+                        <p>No. Daddy PDF is a 100% static, browser-based PDF utility. Merging, splitting, reordering, compressing, and converting all run locally on your device so your files never leave your browser.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Is Daddy PDF free to use?</summary>
+                        <p>Yes. Every tool is free to use with no accounts, watermarks, or daily upload limits.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Will converting a large PDF freeze my browser?</summary>
+                        <p>No. Heavy PDF libraries load only when you open a tool. PDF assembly runs inside a Web Worker where supported, thumbnails load lazily as you scroll, and page-by-page tasks yield to the browser with a progress bar and cancel button.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Why does DOCX to PDF show a layout warning?</summary>
+                        <p>Browser-based conversion approximates Microsoft Word layout without relying on a server or desktop Word installation. Daddy PDF inspects your <code>.docx</code> file before exporting and warns you if it detects features that may shift, such as floating images, custom fonts, merged tables, headers, footers, or changed page counts.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>What image formats can I convert to PDF?</summary>
+                        <p>You can convert JPG, JPEG, PNG, WebP, GIF, and BMP images into a single PDF with custom page size (Fit, A4, Letter), orientation, margins, rotation, and quality settings.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-main">
+            <div class="footer-brand">
+                <a class="brand" href="#home" aria-label="Daddy PDF home">
+                    <svg class="brand-mark" aria-hidden="true"><use href="#icon-mark"></use></svg>
+                    <span>Daddy<span class="brand-accent">PDF</span></span>
+                </a>
+                <p>A little less hassle<br>for your documents.</p>
+            </div>
+            <div class="footer-links">
+                <div><h3>Explore</h3><a href="#home">Home</a><a href="#tools">All tools</a><a href="#about">About</a><a href="#faq">FAQ</a></div>
+                <div><h3>Say hello</h3><a href="mailto:rsingh.py@gmail.com">Email</a><a href="https://rohiyaa.github.io/rohiyaa-portfolio" target="_blank" rel="noopener noreferrer">Developer portfolio</a><a href="https://linkedin.com/in/rohiyaa" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/rohiyaa" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+            </div>
+        </div>
+        <div class="container footer-bottom"><span>© <span id="current-year">2026</span> Daddy PDF</span><span>Runs locally in your browser. Zero uploads.</span></div>
+    </footer>
+
+    <div class="tool-modal" id="tool-modal" role="dialog" aria-modal="true" aria-labelledby="tool-modal-title" hidden>
+        <div class="tool-modal-backdrop" data-close-modal></div>
+        <div class="tool-modal-panel" role="document">
+            <header class="tool-modal-header">
+                <div class="tool-modal-heading">
+                    <span class="tool-icon icon-lilac" id="tool-modal-icon"><svg aria-hidden="true"><use href="#icon-merge"></use></svg></span>
+                    <div>
+                        <p class="tool-modal-tag" id="tool-modal-tag">ORGANIZE</p>
+                        <h2 id="tool-modal-title">Tool</h2>
+                    </div>
+                </div>
+                <div class="tool-modal-header-right">
+                    <span class="privacy-pill" title="Files are processed locally in your browser and never uploaded">
+                        <svg aria-hidden="true"><use href="#icon-shield"></use></svg>
+                        <span>Private · Local only</span>
+                    </span>
+                    <button class="modal-close" type="button" data-close-modal aria-label="Close tool">
+                        <svg aria-hidden="true"><use href="#icon-close"></use></svg>
+                    </button>
+                </div>
+            </header>
+            <div class="tool-modal-body" id="tool-modal-body"></div>
+        </div>
+    </div>
+</body>
+</html>
